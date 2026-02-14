@@ -1,0 +1,21 @@
+2026-02-14 12:16:17 - pdf_converter - INFO - __init__:26 - Initialized PDFMerger
+2026-02-14 12:16:17 - pdf_converter - INFO - merge:60 - Merging 6 PDF files...
+2026-02-14 12:16:17 - pdf_converter - INFO - merge:73 - Adding file 1/6: 1.Cover Page.pdf
+2026-02-14 12:16:17 - pdf_converter - INFO - merge:73 - Adding file 2/6: 2. Certificate - Copy-1.pdf
+2026-02-14 12:16:17 - pdf_converter - INFO - merge:73 - Adding file 3/6: 3.Acknowledgement.pdf
+2026-02-14 12:16:17 - pdf_converter - INFO - merge:73 - Adding file 4/6: 4.Abstract (2).pdf
+2026-02-14 12:16:17 - pdf_converter - INFO - merge:73 - Adding file 5/6: 5.table of contents (3) - Copy.pdf
+2026-02-14 12:16:17 - pdf_converter - INFO - merge:73 - Adding file 6/6: 8. Chapters1.pdf
+2026-02-14 12:16:17 - pdf_converter - INFO - merge:99 - Writing merged PDF to: C:\Users\hemal\Downloads\CDR Docs\Mergepdf\complete.pdf
+2026-02-14 12:16:17 - pdf_converter - INFO - merge:103 - Successfully merged 6 files into C:\Users\hemal\Downloads\CDR Docs\Mergepdf\complete.pdf
+2026-02-14 12:19:30 - pdf_converter - INFO - __init__:26 - Initialized PDFToWordConverter
+2026-02-14 12:19:30 - pdf_converter - ERROR - batch_convert_to_docx:317 - Batch conversion failed
+Traceback (most recent call last):
+  File "C:\Users\hemal\PycharmProjects\PDF_To_Doc\main.py", line 295, in batch_convert_to_docx
+    results = converter.convert_batch(
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hemal\PycharmProjects\PDF_To_Doc\converters\pdf_to_docx.py", line 188, in convert_batch
+    output_path.mkdir(parents=True, exist_ok=True)
+  File "C:\Program Files\Python311\Lib\pathlib.py", line 1116, in mkdir
+    os.mkdir(self, mode)
+OSError: [WinError 123] The filename, directory name, or volume label syntax is incorrect: 'C:\\Users\\hemal\\Downloads\\CDR Docs\\Mergepdf"'
